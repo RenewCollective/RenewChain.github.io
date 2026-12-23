@@ -66,7 +66,7 @@
     <a href="index.html" class="cta-button">Visit Our Main Site</a>
 
     <footer>
-        <span>&copy; 2025 Renew³. All rights reserved. 501(c)(3) Tax-Exempt Organization</span>
+        <span>&copy; 2026 Renew³. All rights reserved. Mission-driven disaster-repair collective</span>
     </footer>
 </body>
 </html>
