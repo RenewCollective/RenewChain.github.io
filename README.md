@@ -62,11 +62,11 @@
 </head>
 <body>
     <h1>Coming Soon!</h1>
-    <p>The Renew Chain Relief Collective Partner Portal is on its way. Stay tuned for updates!</p>
+    <p>The Renew³™ Partner Portal from the Renew Chain Relief Collective is on its way. Stay tuned for updates!</p>
     <a href="index.html" class="cta-button">Visit Our Main Site</a>
 
     <footer>
-        <span>&copy; 2026 Renew³. All rights reserved. Mission-driven disaster-repair collective</span>
+        <span>&copy; 2026 Renew³™. All rights reserved. Mission-driven disaster-repair collective</span>
     </footer>
 </body>
 </html>
